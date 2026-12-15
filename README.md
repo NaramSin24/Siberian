@@ -1,6 +1,6 @@
 # Siberian Fighter
 
-Juego de lucha 2D estilo arcade con tres luchadores: Salo, Javierch y Plátano.
+Juego de lucha 2D estilo arcade con cuatro luchadores: Salo, Javierch, Plátano y Modes.
 
 Jugar: https://naramsin24.github.io/Siberian/
 
