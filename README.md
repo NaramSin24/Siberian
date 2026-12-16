@@ -1,6 +1,6 @@
 # Siberian Fighter
 
-Juego de lucha 2D estilo arcade con siete luchadores: Salo, Javierch, Plátano, Modes, Manu, Motes y Vic.
+Juego de lucha 2D estilo arcade con ocho luchadores: Salo, Javierch, Plátano, Modes, Manu, Motes, Vic y Bocos.
 
 Jugar: https://naramsin24.github.io/Siberian/
 
